@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:28px;box-sizing:border-box;display:flex;gap:18px}
+  .card{flex:1;border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:18px 20px}
+  .k{font-family:var(--font-mono);font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.04em}
+  .kpi{font-family:var(--font-display);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:var(--text-primary);margin-top:6px}
+  .cur{font-size:.55em;color:var(--text-muted);font-weight:600}
+  .delta{font-size:13px;font-weight:600;color:#0E9F5B;margin-top:4px}
+  .note{font-size:12px;color:var(--text-muted);margin-top:12px}
+</style></head>
+<body>
+  <div class="card">
+    <div class="k">Today's revenue</div>
+    <div class="kpi" style="font-size:46px"><span class="cur">SAR </span>487,592</div>
+    <div class="delta">↑ +12.5% from yesterday</div>
+    <div class="note">Tabular figures · .rm-kpi</div>
+  </div>
+  <div class="card">
+    <div class="k">Avg ticket</div>
+    <div class="kpi" style="font-size:46px"><span class="cur">SAR </span>48.83</div>
+    <div class="delta">↑ +2.7%</div>
+    <div class="note">Currency reads smaller than the amount</div>
+  </div>
+  <div class="card" style="flex:.8">
+    <div class="k">Kitchen time</div>
+    <div class="kpi" style="font-size:46px;font-family:'Geist Mono'">19:42</div>
+    <div class="delta" style="color:#D97E06">▲ 02:10 over target</div>
+    <div class="note">Geist Mono for timers</div>
+  </div>
+</body></html>

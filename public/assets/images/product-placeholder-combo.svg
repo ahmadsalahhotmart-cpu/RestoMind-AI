@@ -1,0 +1,16 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Combo product artwork</title>
+  <desc id="desc">Neutral combo meal product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F6F4FA"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <circle cx="320" cy="202" r="116" fill="#F0EAFB"/>
+  <path d="M212 260C244 218 282 198 326 198C370 198 408 218 442 260" stroke="#D9DED5" stroke-width="16" stroke-linecap="round"/>
+  <path d="M230 202C242 160 280 136 306 136C332 136 370 160 382 202C362 222 334 232 306 232C278 232 250 222 230 202Z" fill="#0F5B4C"/>
+  <path d="M246 197C264 184 284 178 306 178C328 178 348 184 366 197" stroke="#33D3A0" stroke-width="10" stroke-linecap="round"/>
+  <path d="M386 158H440L430 266H396L386 158Z" fill="#7C3AED"/>
+  <path d="M394 192H432" stroke="#F97316" stroke-width="10" stroke-linecap="round"/>
+  <path d="M244 252H366" stroke="#0B493E" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="222" cy="138" r="8" fill="#F59E0B"/>
+  <circle cx="454" cy="214" r="8" fill="#16A672"/>
+  <path d="M252 326H388" stroke="#DCD5E8" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Burger product artwork</title>
+  <desc id="desc">Neutral burger-style food product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F6F7F4"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <circle cx="320" cy="198" r="110" fill="#E5F3EF"/>
+  <path d="M228 188C242 136 289 108 320 108C351 108 398 136 412 188C389 212 354 226 320 226C286 226 251 212 228 188Z" fill="#0F5B4C"/>
+  <path d="M250 184C271 168 295 160 320 160C345 160 369 168 390 184" stroke="#33D3A0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M252 216H388" stroke="#0B493E" stroke-width="15" stroke-linecap="round"/>
+  <path d="M268 244H372" stroke="#F97316" stroke-width="13" stroke-linecap="round"/>
+  <path d="M236 270H404" stroke="#0F5B4C" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="249" cy="134" r="8" fill="#F59E0B"/>
+  <circle cx="410" cy="141" r="7" fill="#16A672"/>
+  <path d="M258 326H382" stroke="#D9DED5" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:#E9ECE6;padding:26px;box-sizing:border-box}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .sw{border-radius:12px;height:78px;border:1px solid var(--border-subtle);display:flex;flex-direction:column;justify-content:flex-end;padding:10px}
+  .sw b{font-size:12px;font-weight:600;color:#111827}
+  .sw span{font-family:var(--font-mono);font-size:10px;color:#8A9389}
+  .txtrow{display:flex;gap:22px;margin-top:18px;align-items:baseline}
+  .t{font-weight:600}
+</style></head>
+<body>
+  <div class="grid">
+    <div class="sw" style="background:#F6F7F4"><b>App</b><span>#F6F7F4</span></div>
+    <div class="sw" style="background:#FFFFFF"><b>Surface</b><span>#FFFFFF</span></div>
+    <div class="sw" style="background:#F9FAF7"><b>Surface soft</b><span>#F9FAF7</span></div>
+    <div class="sw" style="background:#EEF2ED"><b>Surface muted</b><span>#EEF2ED</span></div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+    <div class="sw" style="background:#FFF;border-color:#E5E7DF"><b>Border subtle</b><span>#E5E7DF</span></div>
+    <div class="sw" style="background:#FFF;border:1px solid #D1D5C9"><b>Border strong</b><span>#D1D5C9</span></div>
+    <div class="sw" style="background:#FFF;border:2px solid #16A672"><b>Focus ring</b><span>#16A672</span></div>
+    <div class="sw" style="background:#F3F5F2"><b>Inset</b><span>#F3F5F2</span></div>
+  </div>
+  <div class="txtrow">
+    <span class="t" style="color:#111827;font-size:18px">Primary text</span>
+    <span class="t" style="color:#4B5563;font-size:15px">Secondary</span>
+    <span class="t" style="color:#8A9389;font-size:13px">Muted</span>
+  </div>
+</body></html>

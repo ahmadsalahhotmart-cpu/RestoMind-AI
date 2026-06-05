@@ -1,0 +1,19 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Product image</title>
+  <desc id="desc">Neutral food product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F6F7F4"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <path d="M92 306C140 237 208 203 298 204C395 205 474 242 548 306" stroke="#E5E7DF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="320" cy="196" r="104" fill="#E5F3EF"/>
+  <circle cx="320" cy="196" r="82" fill="#FFFFFF"/>
+  <path d="M238 191C250 141 291 111 320 111C349 111 390 141 402 191C382 214 351 228 320 228C289 228 258 214 238 191Z" fill="#0F5B4C"/>
+  <path d="M255 185C274 169 296 161 320 161C344 161 366 169 385 185" stroke="#33D3A0" stroke-width="12" stroke-linecap="round"/>
+  <path d="M252 215H388" stroke="#0B493E" stroke-width="15" stroke-linecap="round"/>
+  <path d="M270 244H370" stroke="#F97316" stroke-width="13" stroke-linecap="round"/>
+  <path d="M238 270H402" stroke="#0F5B4C" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="250" cy="132" r="9" fill="#F59E0B"/>
+  <circle cx="408" cy="140" r="7" fill="#16A672"/>
+  <circle cx="445" cy="224" r="8" fill="#7C3AED"/>
+  <circle cx="204" cy="230" r="7" fill="#D92D20"/>
+  <path d="M268 328H372" stroke="#D9DED5" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:22px;box-sizing:border-box}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  thead th{text-align:start;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--text-muted);padding:0 12px 12px;border-bottom:1px solid var(--border-subtle)}
+  tbody td{padding:13px 12px;border-bottom:1px solid var(--border-subtle);color:var(--text-secondary)}
+  tbody tr:hover{background:var(--bg-surface-soft)}
+  .inv{font-family:var(--font-mono);font-weight:600;color:var(--text-primary)}
+  .sup{display:flex;align-items:center;gap:9px;color:var(--text-primary);font-weight:500}
+  .av{width:26px;height:26px;border-radius:7px;background:var(--brand-primary-soft);color:var(--brand-primary);display:grid;place-items:center;font-size:11px;font-weight:700}
+  .amt{font-variant-numeric:tabular-nums;color:var(--text-primary);font-weight:600;text-align:end}
+  .b{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .b::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+  .paid{color:#0E9F5B;background:#ECFDF3}.due{color:#D97E06;background:#FFFAEB}.over{color:#B42318;background:#FEF3F2}
+  th.r,td.r{text-align:end}
+</style></head>
+<body>
+  <table>
+    <thead><tr><th>Invoice</th><th>Supplier</th><th>Status</th><th class="r">Due</th><th class="r">Amount</th></tr></thead>
+    <tbody>
+      <tr><td class="inv">#INV-2048</td><td><div class="sup"><span class="av">FM</span>Fresh Market Co.</div></td><td><span class="b over">Overdue</span></td><td class="r">2 days ago</td><td class="amt">SAR 4,280</td></tr>
+      <tr><td class="inv">#INV-2051</td><td><div class="sup"><span class="av">GD</span>Gulf Dairy</div></td><td><span class="b due">Due soon</span></td><td class="r">in 3 days</td><td class="amt">SAR 1,940</td></tr>
+      <tr><td class="inv">#INV-2052</td><td><div class="sup"><span class="av">PB</span>Prime Beverages</div></td><td><span class="b paid">Paid</span></td><td class="r">—</td><td class="amt">SAR 2,610</td></tr>
+    </tbody>
+  </table>
+</body></html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:26px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .st{border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:14px 16px;display:flex;align-items:center;gap:12px}
+  .dot{width:32px;height:32px;border-radius:8px;flex:none}
+  .nm{font-size:14px;font-weight:600;color:var(--text-primary)}
+  .hx{font-family:var(--font-mono);font-size:11px;color:var(--text-muted)}
+  .pills{display:flex;gap:10px;flex-wrap:wrap}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:600}
+  .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+</style></head>
+<body>
+  <div class="grid">
+    <div class="st"><div class="dot" style="background:#12B76A"></div><div><div class="nm">Success</div><div class="hx">#12B76A · completed · connected</div></div></div>
+    <div class="st"><div class="dot" style="background:#F59E0B"></div><div><div class="nm">Warning</div><div class="hx">#F59E0B · needs attention</div></div></div>
+    <div class="st"><div class="dot" style="background:#D92D20"></div><div><div class="nm">Danger</div><div class="hx">#D92D20 · failed · high risk</div></div></div>
+    <div class="st"><div class="dot" style="background:#2563EB"></div><div><div class="nm">Info</div><div class="hx">#2563EB · processing</div></div></div>
+  </div>
+  <div class="pills">
+    <span class="pill" style="color:#0E9F5B;background:#ECFDF3">Completed</span>
+    <span class="pill" style="color:#D97E06;background:#FFFAEB">Delayed</span>
+    <span class="pill" style="color:#B42318;background:#FEF3F2">Failed</span>
+    <span class="pill" style="color:#1D4ED8;background:#EFF6FF">Processing</span>
+    <span class="pill" style="color:#EA6A0C;background:#FFF3E8">Cooking</span>
+    <span class="pill" style="color:#6D28D9;background:#F0E9FF">AI generated</span>
+  </div>
+</body></html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-app);padding:24px;box-sizing:border-box;display:flex;gap:16px}
+  .col{display:flex;flex-direction:column;gap:14px;flex:1}
+  /* order queue card */
+  .order{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:16px;box-shadow:var(--shadow-soft)}
+  .oh{display:flex;align-items:center;justify-content:space-between}
+  .onum{font-family:var(--font-mono);font-weight:600;font-size:14px;color:var(--text-primary)}
+  .otype{font-size:12px;font-weight:600;color:var(--accent-order);background:var(--accent-order-soft);padding:3px 9px;border-radius:7px}
+  .items{margin:12px 0;display:flex;flex-direction:column;gap:7px}
+  .it{display:flex;justify-content:space-between;font-size:13.5px;color:var(--text-secondary)}
+  .it b{color:var(--text-primary);font-weight:600}
+  .qty{font-family:var(--font-mono);color:var(--text-muted)}
+  .of{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--border-subtle);padding-top:11px}
+  .timer{display:inline-flex;align-items:center;gap:5px;font-family:var(--font-mono);font-size:13px;font-weight:600;color:var(--warning-600)}
+  .timer i{width:14px;height:14px}
+  .total{font-weight:700;color:var(--text-primary);font-variant-numeric:tabular-nums}
+  /* menu item card */
+  .menu{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-soft)}
+  .thumb{height:96px;background:linear-gradient(135deg,#FFE8D2,#FDBA74);display:grid;place-items:center;color:#B45309;font-size:12px;font-weight:600}
+  .mb{padding:13px 14px}
+  .mname{font-size:15px;font-weight:600;color:var(--text-primary)}
+  .mmeta{font-size:12px;color:var(--text-muted);margin-top:2px}
+  .mfoot{display:flex;align-items:center;justify-content:space-between;margin-top:11px}
+  .price{font-weight:700;color:var(--accent-order);font-variant-numeric:tabular-nums}
+  .add{width:34px;height:34px;border-radius:10px;background:var(--accent-order);color:#fff;border:none;display:grid;place-items:center;cursor:pointer}
+  .add i{width:17px;height:17px}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="col">
+    <div class="order">
+      <div class="oh"><span class="onum">#569124</span><span class="otype">Dine-in · T12</span></div>
+      <div class="items">
+        <div class="it"><span><span class="qty">2×</span> <b>Green Linguine</b></span><span>54.00</span></div>
+        <div class="it"><span><span class="qty">1×</span> <b>Fresh Basil Salad</b></span><span>15.70</span></div>
+        <div class="it"><span><span class="qty">2×</span> <b>Sparkling Water</b></span><span>14.30</span></div>
+      </div>
+      <div class="of"><span class="timer"><i data-lucide="timer"></i>06:12</span><span class="total">SAR 84.00</span></div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="menu">
+      <div class="thumb">FOOD IMAGE</div>
+      <div class="mb">
+        <div class="mname">Green Linguine</div>
+        <div class="mmeta">18 plates available · Main courses</div>
+        <div class="mfoot"><span class="price">SAR 27.00</span><button class="add"><i data-lucide="plus"></i></button></div>
+      </div>
+    </div>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

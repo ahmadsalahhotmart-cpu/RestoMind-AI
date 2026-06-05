@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "../styles/tokens.css"; /* Correct relative path */
+
+/* Custom variant for class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-background: var(--rm-bg-app);
+  --color-surface: var(--rm-bg-surface);
+  --color-surface-soft: var(--rm-bg-surface-soft);
+  --color-surface-muted: var(--rm-bg-surface-muted);
+  --color-surface-elevated: var(--rm-bg-elevated); /* Used in dark mode */
+
+  --color-text-primary: var(--rm-text-primary);
+  --color-text-secondary: var(--rm-text-secondary);
+  --color-text-muted: var(--rm-text-muted);
+  --color-text-inverse: var(--rm-text-inverse);
+
+  --color-border-subtle: var(--rm-border-subtle);
+  --color-border-strong: var(--rm-border-strong);
+
+  --color-primary: var(--rm-brand-primary);
+  --color-primary-hover: var(--rm-brand-primary-hover);
+  --color-primary-soft: var(--rm-brand-primary-soft);
+  --color-emerald: var(--rm-brand-emerald);
+  --color-emerald-soft: var(--rm-brand-emerald-soft);
+
+  --color-accent-order: var(--rm-accent-order);
+  --color-accent-order-soft: var(--rm-accent-order-soft);
+  --color-accent-prep: var(--rm-accent-prep);
+  --color-accent-prep-soft: var(--rm-accent-prep-soft);
+  --color-accent-ai: var(--rm-accent-ai);
+  --color-accent-ai-soft: var(--rm-accent-ai-soft);
+  --color-accent-finance: var(--rm-accent-finance);
+  --color-accent-finance-soft: var(--rm-accent-finance-soft);
+  --color-accent-warning: var(--rm-accent-warning);
+  --color-accent-warning-soft: var(--rm-accent-warning-soft);
+  --color-accent-danger: var(--rm-accent-danger);
+  --color-accent-danger-soft: var(--rm-accent-danger-soft);
+  --color-accent-success: var(--rm-accent-success);
+  --color-accent-success-soft: var(--rm-accent-success-soft);
+
+  /* Radius */
+  --radius-xs: var(--rm-radius-xs);
+  --radius-sm: var(--rm-radius-sm);
+  --radius-md: var(--rm-radius-md);
+  --radius-lg: var(--rm-radius-lg);
+  --radius-xl: var(--rm-radius-xl);
+  --radius-2xl: var(--rm-radius-2xl);
+  --radius-pill: var(--rm-radius-pill);
+
+  /* Shadows */
+  --shadow-soft: var(--rm-shadow-soft);
+  --shadow-card: var(--rm-shadow-card);
+  --shadow-popover: var(--rm-shadow-popover);
+  --shadow-modal: var(--rm-shadow-modal);
+  --shadow-glow-ai: var(--rm-shadow-glow-ai);
+
+  /* Motion Durations */
+  --duration-fast: var(--rm-motion-fast);
+  --duration-base: var(--rm-motion-base);
+  --duration-popover: var(--rm-motion-popover);
+  --duration-drawer: var(--rm-motion-drawer);
+  --duration-page: var(--rm-motion-page);
+  --duration-dashboard-reveal: var(--rm-motion-dashboard-reveal);
+  --duration-ai-generation: var(--rm-motion-ai-generation);
+
+  /* Font Families */
+  --font-arabic: var(--rm-font-arabic);
+  --font-english: var(--rm-font-english);
+
+  /* Text Sizes and Line Heights */
+  --text-display: var(--rm-font-display-size);
+  --text-display--line-height: var(--rm-font-display-lh);
+  --text-h1: var(--rm-font-h1-size);
+  --text-h1--line-height: var(--rm-font-h1-lh);
+  --text-h2: var(--rm-font-h2-size);
+  --text-h2--line-height: var(--rm-font-h2-lh);
+  --text-h3: var(--rm-font-h3-size);
+  --text-h3--line-height: var(--rm-font-h3-lh);
+  --text-title: var(--rm-font-title-size);
+  --text-title--line-height: var(--rm-font-title-lh);
+  --text-body: var(--rm-font-body-size);
+  --text-body--line-height: var(--rm-font-body-lh);
+  --text-body-small: var(--rm-font-body-small-size);
+  --text-body-small--line-height: var(--rm-font-body-small-lh);
+  --text-caption: var(--rm-font-caption-size);
+  --text-caption--line-height: var(--rm-font-caption-lh);
+  --text-micro: var(--rm-font-micro-size);
+  --text-micro--line-height: var(--rm-font-micro-lh);
+}
+
+/* Single body rule with adjusted font-family */
+body {
+  background: var(--rm-bg-app);
+  color: var(--rm-text-primary);
+  font-family: var(--rm-font-english);
+}
+
+html[dir="rtl"] body,
+html[lang="ar"] body {
+  font-family: var(--rm-font-arabic);
+}

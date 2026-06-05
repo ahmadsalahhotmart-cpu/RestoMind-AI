@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:#070B0A;padding:24px;box-sizing:border-box;display:flex;gap:14px}
+  .kds{flex:1;background:var(--bg-surface);border:1px solid var(--border-subtle);border-top:3px solid var(--st);border-radius:var(--radius-md);padding:14px 15px}
+  .kh{display:flex;align-items:center;justify-content:space-between}
+  .knum{font-family:var(--font-mono);font-weight:600;font-size:15px;color:var(--text-primary)}
+  .ktag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--st)}
+  .ktimer{display:inline-flex;align-items:center;gap:5px;font-family:var(--font-mono);font-weight:600;font-size:18px;color:var(--st);margin-top:10px}
+  .ktimer i{width:16px;height:16px}
+  .kitems{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+  .ki{display:flex;gap:9px;font-size:14px;color:var(--text-primary)}
+  .ki .q{font-family:var(--font-mono);color:var(--text-muted);font-weight:600}
+  .ki small{color:var(--text-muted);font-size:12px}
+  .kbtn{margin-top:14px;width:100%;height:38px;border:none;border-radius:10px;background:var(--st);color:#06120E;font:inherit;font-weight:700;font-size:13px;cursor:pointer}
+  .ghost{background:transparent;color:var(--st);border:1px solid var(--st)}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="kds" style="--st:#FB923C">
+    <div class="kh"><span class="knum">#569124</span><span class="ktag">Cooking</span></div>
+    <div class="ktimer"><i data-lucide="flame"></i>06:12</div>
+    <div class="kitems">
+      <div class="ki"><span class="q">2×</span><div>Green Linguine<br><small>No parmesan</small></div></div>
+      <div class="ki"><span class="q">1×</span><div>Fresh Basil Salad</div></div>
+    </div>
+    <button class="kbtn">Mark ready</button>
+  </div>
+  <div class="kds" style="--st:#F87171">
+    <div class="kh"><span class="knum">#569119</span><span class="ktag">Delayed</span></div>
+    <div class="ktimer"><i data-lucide="alert-triangle"></i>14:38</div>
+    <div class="kitems">
+      <div class="ki"><span class="q">1×</span><div>Sunrise Sirloin<br><small>Well done</small></div></div>
+      <div class="ki"><span class="q">3×</span><div>Garlic Noodles</div></div>
+    </div>
+    <button class="kbtn">Mark ready</button>
+  </div>
+  <div class="kds" style="--st:#4ADE80">
+    <div class="kh"><span class="knum">#569108</span><span class="ktag">Ready</span></div>
+    <div class="ktimer"><i data-lucide="check-circle-2"></i>Done</div>
+    <div class="kitems">
+      <div class="ki"><span class="q">2×</span><div>Lumpiang Sariwa</div></div>
+      <div class="ki"><span class="q">1×</span><div>Sparkling Water</div></div>
+    </div>
+    <button class="kbtn ghost">Hand off</button>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

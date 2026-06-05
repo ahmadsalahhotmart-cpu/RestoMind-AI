@@ -1,0 +1,16 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Meals product artwork</title>
+  <desc id="desc">Neutral meals-style food product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F6F7F4"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <circle cx="320" cy="198" r="110" fill="#FEF3E2"/>
+  <path d="M245 178C245 178 265 158 320 158C375 158 395 178 395 178" stroke="#D97706" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="320" cy="220" rx="90" ry="35" fill="#92400E"/>
+  <ellipse cx="320" cy="215" rx="80" ry="28" fill="#B45309"/>
+  <path d="M265 195H375" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="320" cy="198" r="12" fill="#FBBF24"/>
+  <path d="M260 250H380" stroke="#D6D3D1" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="260" cy="135" r="7" fill="#F97316"/>
+  <circle cx="380" cy="140" r="6" fill="#EA580C"/>
+  <path d="M258 310H382" stroke="#D9DED5" stroke-width="10" stroke-linecap="round"/>
+</svg>

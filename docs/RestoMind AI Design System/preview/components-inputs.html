@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:28px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px;flex:1}
+  .lab{font-size:13px;font-weight:500;color:var(--text-secondary)}
+  .ctl{display:flex;align-items:center;gap:9px;height:42px;padding:0 13px;border:1px solid var(--border-strong);border-radius:12px;background:var(--bg-surface);color:var(--text-primary);font-size:14px}
+  .ctl i{width:17px;height:17px;color:var(--text-muted)}
+  .ctl.focus{border-color:var(--teal-500);box-shadow:0 0 0 3px var(--brand-emerald-soft)}
+  .ctl input{border:none;outline:none;font:inherit;flex:1;background:transparent;color:inherit}
+  .ph{color:var(--text-muted)}
+  .row{display:flex;gap:14px}
+  .err{border-color:var(--danger-500);box-shadow:0 0 0 3px var(--danger-50)}
+  .emsg{font-size:12px;color:var(--danger-600)}
+  .search{height:44px;border-radius:999px;background:var(--bg-inset);border-color:transparent}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="ctl search"><i data-lucide="search"></i><span class="ph">Search orders, menu, customers…</span><span style="margin-inline-start:auto;font-family:var(--font-mono);font-size:11px;color:var(--text-muted)">⌘K</span></div>
+  <div class="row">
+    <div class="field"><span class="lab">Customer name</span><div class="ctl focus"><input value="Layla Hassan"></div></div>
+    <div class="field"><span class="lab">Order type</span><div class="ctl"><span>Dine-in</span><i data-lucide="chevron-down" style="margin-inline-start:auto"></i></div></div>
+  </div>
+  <div class="row">
+    <div class="field"><span class="lab">Table</span><div class="ctl"><span class="ph">Select table</span><i data-lucide="chevron-down" style="margin-inline-start:auto"></i></div></div>
+    <div class="field"><span class="lab">Voucher code</span><div class="ctl err"><input value="SAVE20X"><i data-lucide="alert-circle" style="color:var(--danger-500)"></i></div><span class="emsg">This code has expired.</span></div>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

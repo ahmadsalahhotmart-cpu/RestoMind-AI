@@ -1,0 +1,6 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RestoMind AI mark">
+  <rect width="96" height="96" rx="26" fill="#0F5B4C"></rect>
+  <circle cx="48" cy="48" r="22" stroke="#33D3A0" stroke-width="3.5" fill="none" opacity="0.55"></circle>
+  <path d="M37 62V34h13.5c5.8 0 9.5 3.4 9.5 8.6 0 4-2.3 6.9-6 8L61 62h-7.6l-5.4-9.6H44V62h-7Zm7-15.4h6c2.3 0 3.8-1.4 3.8-3.6S59.3 39.4 57 39.4h-6v7.2Z" fill="#FFFFFF"></path>
+  <circle cx="69" cy="29" r="6" fill="#F97316"></circle>
+</svg>

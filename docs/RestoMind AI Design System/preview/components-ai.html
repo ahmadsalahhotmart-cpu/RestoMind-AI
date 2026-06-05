@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-app);padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}
+  .promptbar{display:flex;align-items:center;gap:11px;background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:16px;padding:13px 15px;box-shadow:var(--shadow-glow-ai),var(--shadow-soft)}
+  .spark{width:30px;height:30px;border-radius:9px;background:var(--accent-ai-soft);display:grid;place-items:center}
+  .spark i{width:17px;height:17px;color:var(--accent-ai)}
+  .promptbar .ph{flex:1;color:var(--text-muted);font-size:14.5px}
+  .send{width:34px;height:34px;border-radius:10px;background:var(--brand-primary);border:none;display:grid;place-items:center}
+  .send i{width:17px;height:17px;color:#fff}
+  .resp{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:16px;padding:17px 18px;box-shadow:var(--shadow-soft)}
+  .rh{display:flex;align-items:center;gap:8px;color:var(--accent-ai);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+  .rh i{width:15px;height:15px}
+  .rtitle{font-size:16px;font-weight:600;color:var(--text-primary);margin:9px 0 6px}
+  .rbody{font-size:14px;line-height:22px;color:var(--text-secondary)}
+  .rbody b{color:var(--text-primary)}
+  .actions{display:flex;gap:9px;margin-top:14px}
+  .a{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:7px 13px;border-radius:9px;border:1px solid var(--border-strong);background:var(--bg-surface);color:var(--text-primary);cursor:pointer}
+  .a.prim{background:var(--brand-primary);color:#fff;border-color:transparent}
+  .a i{width:14px;height:14px}
+  .think{display:flex;align-items:center;gap:9px;color:var(--text-muted);font-size:13.5px}
+  .think .d{width:6px;height:6px;border-radius:50%;background:var(--accent-ai);animation:b 1s infinite alternate}
+  .think .d:nth-child(2){animation-delay:.2s}.think .d:nth-child(3){animation-delay:.4s}
+  @keyframes b{to{opacity:.25;transform:translateY(-3px)}}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="promptbar">
+    <div class="spark"><i data-lucide="sparkles"></i></div>
+    <span class="ph">Ask about sales, orders, campaigns, or inventory…</span>
+    <button class="send"><i data-lucide="arrow-up"></i></button>
+  </div>
+  <div class="resp">
+    <div class="rh"><i data-lucide="sparkles"></i>AI Insight · based on last 7 days</div>
+    <div class="rtitle">Dinner rush is outpacing kitchen capacity</div>
+    <div class="rbody">Orders peak <b>7–9pm</b> but average cook time rises to <b>22 min</b>, 31% above target. Consider prepping <b>Green Linguine</b> and <b>Basil Salad</b> bases ahead of service.</div>
+    <div class="actions">
+      <button class="a prim"><i data-lucide="check"></i>Create prep task</button>
+      <button class="a"><i data-lucide="bar-chart-2"></i>Explain chart</button>
+      <button class="a"><i data-lucide="pencil"></i>Edit</button>
+    </div>
+  </div>
+  <div class="resp" style="display:flex;align-items:center;gap:12px">
+    <div class="spark"><i data-lucide="sparkles"></i></div>
+    <div class="think"><span>Analyzing your branch data</span><span class="d"></span><span class="d"></span><span class="d"></span></div>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

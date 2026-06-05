@@ -1,0 +1,58 @@
+import type { MenuCategory } from "@/types/menu";
+
+export const mockCategories: MenuCategory[] = [
+  {
+    id: "cat_burgers",
+    name: "Burgers",
+    nameAr: "برجر",
+    slug: "burgers",
+    imageUrl: "/assets/mock/categories/burgers.png",
+    sortOrder: 1,
+    isActive: true,
+  },
+  {
+    id: "cat_grilled",
+    name: "Grilled Meals",
+    nameAr: "وجبات مشوية",
+    slug: "grilled-meals",
+    imageUrl: "/assets/mock/categories/grilled.png",
+    sortOrder: 2,
+    isActive: true,
+  },
+  {
+    id: "cat_combos",
+    name: "Combos",
+    nameAr: "كومبو",
+    slug: "combos",
+    imageUrl: "/assets/mock/categories/combos.png",
+    sortOrder: 3,
+    isActive: true,
+  },
+  {
+    id: "cat_sides",
+    name: "Sides",
+    nameAr: "إضافات جانبية",
+    slug: "sides",
+    imageUrl: "/assets/mock/categories/sides.png",
+    sortOrder: 4,
+    isActive: true,
+  },
+  {
+    id: "cat_drinks",
+    name: "Drinks",
+    nameAr: "مشروبات",
+    slug: "drinks",
+    imageUrl: "/assets/mock/categories/drinks.png",
+    sortOrder: 5,
+    isActive: true,
+  },
+  {
+    id: "cat_desserts",
+    name: "Desserts",
+    nameAr: "حلويات",
+    slug: "desserts",
+    imageUrl: "/assets/mock/categories/desserts.png",
+    sortOrder: 6,
+    isActive: true,
+  },
+];

@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-app);padding:28px;box-sizing:border-box;display:flex;gap:18px}
+  .panel{flex:1;border-radius:var(--radius-lg);border:1px solid var(--border-subtle);padding:26px 24px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+  .light{background:var(--bg-surface)}
+  .dark{background:#111716;border-color:#26332F}
+  img{height:46px;display:block}
+  .mark-row{display:flex;gap:14px;align-items:center}
+  .mk{width:44px;height:44px;border-radius:13px;display:grid;place-items:center}
+  .tag{font-family:var(--font-mono);font-size:11px;color:var(--text-muted)}
+  .dark .tag{color:#77857F}
+</style></head>
+<body>
+  <div class="panel light">
+    <img src="../assets/logo-full.svg" alt="RestoMind AI logo">
+    <div class="mark-row">
+      <img src="../assets/logo-mark.svg" alt="mark" style="height:44px;width:44px;border-radius:13px">
+      <span class="tag">logo-mark.svg · logo-full.svg</span>
+    </div>
+  </div>
+  <div class="panel dark">
+    <img src="../assets/logo-full-dark.svg" alt="RestoMind AI logo dark">
+    <div class="mark-row">
+      <img src="../assets/logo-mark.svg" alt="mark" style="height:44px;width:44px;border-radius:13px">
+      <span class="tag">on dark surface</span>
+    </div>
+  </div>
+</body></html>

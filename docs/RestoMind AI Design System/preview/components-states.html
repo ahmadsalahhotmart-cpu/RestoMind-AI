@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-app);padding:24px;box-sizing:border-box;display:flex;gap:16px}
+  .card{flex:1;background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:24px;box-shadow:var(--shadow-soft)}
+  /* empty */
+  .empty{text-align:center}
+  .eic{width:54px;height:54px;border-radius:15px;background:var(--brand-primary-soft);display:grid;place-items:center;margin:0 auto 14px}
+  .eic i{width:26px;height:26px;color:var(--brand-primary)}
+  .et{font-size:16px;font-weight:600;color:var(--text-primary)}
+  .ed{font-size:13.5px;line-height:20px;color:var(--text-muted);margin:6px 0 16px}
+  .cta{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 16px;border-radius:11px;background:var(--brand-primary);color:#fff;border:none;font:inherit;font-weight:600;font-size:13.5px;cursor:pointer}
+  .cta i{width:15px;height:15px}
+  /* skeleton */
+  .sk{border-radius:7px;background:linear-gradient(90deg,var(--bg-inset) 25%,var(--bg-surface-muted) 50%,var(--bg-inset) 75%);background-size:200% 100%;animation:sh 1.4s infinite}
+  @keyframes sh{to{background-position:-200% 0}}
+  .skrow{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .lbl{font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:14px}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="card empty">
+    <div class="lbl" style="text-align:start">EMPTY STATE</div>
+    <div class="eic"><i data-lucide="plug-zap"></i></div>
+    <div class="et">Connect your POS to unlock sales</div>
+    <div class="ed">Once connected, revenue, orders, and kitchen speed appear here automatically.</div>
+    <button class="cta"><i data-lucide="plus"></i>Connect POS</button>
+  </div>
+  <div class="card">
+    <div class="lbl">LOADING · SKELETON</div>
+    <div class="skrow"><div class="sk" style="width:44px;height:44px;border-radius:11px"></div><div style="flex:1"><div class="sk" style="height:13px;width:60%;margin-bottom:8px"></div><div class="sk" style="height:11px;width:40%"></div></div></div>
+    <div class="sk" style="height:13px;width:100%;margin-bottom:10px"></div>
+    <div class="sk" style="height:13px;width:88%;margin-bottom:10px"></div>
+    <div class="sk" style="height:13px;width:94%;margin-bottom:20px"></div>
+    <div class="sk" style="height:74px;width:100%;border-radius:12px"></div>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

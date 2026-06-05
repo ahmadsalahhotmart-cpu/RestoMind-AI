@@ -1,0 +1,40 @@
+import type { NotificationItem } from "@/types/notification";
+
+export const mockNotifications: NotificationItem[] = [
+  {
+    id: "notif_001",
+    type: "order_delayed",
+    title: "Order #1002 is delayed",
+    titleAr: "الطلب #1002 متأخر",
+    message: "Jeddah branch order exceeded estimated prep time.",
+    messageAr: "طلب فرع جدة تجاوز وقت التحضير المتوقع.",
+    priority: "high",
+    status: "unread",
+    href: "/app/orders/order_1002",
+    createdAt: "2026-06-01T18:50:00.000Z",
+  },
+  {
+    id: "notif_002",
+    type: "inventory_low",
+    title: "Fries stock is low",
+    titleAr: "مخزون البطاطس منخفض",
+    message: "Current fries stock is below threshold.",
+    messageAr: "مخزون البطاطس الحالي أقل من الحد المسموح.",
+    priority: "medium",
+    status: "unread",
+    href: "/app/inventory",
+    createdAt: "2026-06-01T18:30:00.000Z",
+  },
+  {
+    id: "notif_003",
+    type: "campaign_opportunity",
+    title: "AI found a campaign opportunity",
+    titleAr: "AI وجد فرصة حملة",
+    message: "Smoke Combo can be pushed tonight through direct ordering.",
+    messageAr: "يمكن دفع كومبو سموك الليلة عبر الطلب المباشر.",
+    priority: "low",
+    status: "read",
+    href: "/app/ai",
+    createdAt: "2026-06-01T17:40:00.000Z",
+  },
+];

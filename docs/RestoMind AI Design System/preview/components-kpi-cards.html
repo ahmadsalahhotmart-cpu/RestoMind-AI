@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-app);padding:24px;box-sizing:border-box;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .kpi{background:var(--bg-surface);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:16px 17px;box-shadow:var(--shadow-soft)}
+  .top{display:flex;align-items:center;gap:8px;color:var(--text-muted)}
+  .top i{width:16px;height:16px}
+  .top span{font-size:12.5px;font-weight:600}
+  .ic{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;margin-inline-start:auto}
+  .ic i{width:16px;height:16px}
+  .val{font-family:var(--font-display);font-weight:700;font-size:30px;letter-spacing:-.02em;color:var(--text-primary);font-variant-numeric:tabular-nums;margin-top:10px}
+  .cur{font-size:.5em;color:var(--text-muted)}
+  .delta{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;margin-top:6px}
+  .up{color:#0E9F5B}.down{color:#B42318}
+  .feat{grid-column:span 2;background:var(--brand-primary);color:#fff;border:none}
+  .feat .top,.feat .top i{color:rgba(255,255,255,.75)}
+  .feat .val{color:#fff;font-size:38px}
+  .feat .cur{color:rgba(255,255,255,.7)}
+  .spark{display:flex;align-items:flex-end;gap:3px;height:34px;margin-top:10px}
+  .spark i{flex:1;background:rgba(255,255,255,.4);border-radius:2px}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div class="kpi feat">
+    <div class="top"><i data-lucide="trending-up"></i><span>Today's revenue</span><div class="ic" style="background:rgba(255,255,255,.15)"><i data-lucide="arrow-up-right"></i></div></div>
+    <div class="val"><span class="cur">SAR </span>487,592</div>
+    <div class="spark"><i style="height:40%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:65%"></i><i style="height:100%;background:#fff"></i></div>
+  </div>
+  <div class="kpi">
+    <div class="top"><i data-lucide="receipt"></i><span>Orders</span><div class="ic" style="background:var(--accent-order-soft)"><i data-lucide="shopping-bag" style="color:var(--accent-order)"></i></div></div>
+    <div class="val">1,284</div><div class="delta up"><i data-lucide="arrow-up" style="width:13px;height:13px"></i>+3.2%</div>
+  </div>
+  <div class="kpi">
+    <div class="top"><i data-lucide="timer"></i><span>Kitchen time</span><div class="ic" style="background:var(--warning-50)"><i data-lucide="flame" style="color:var(--warning-500)"></i></div></div>
+    <div class="val" style="font-family:var(--font-mono)">19:42</div><div class="delta down"><i data-lucide="arrow-up" style="width:13px;height:13px"></i>2:10 over target</div>
+  </div>
+  <div class="kpi">
+    <div class="top"><i data-lucide="package"></i><span>Stock risk</span><div class="ic" style="background:var(--prep-50)"><i data-lucide="leaf" style="color:var(--prep-600)"></i></div></div>
+    <div class="val">3 <span style="font-size:14px;color:var(--text-muted);font-weight:600">items</span></div><div class="delta" style="color:var(--text-muted)">Reorder suggested</div>
+  </div>
+  <script>lucide.createIcons();</script>
+</body></html>

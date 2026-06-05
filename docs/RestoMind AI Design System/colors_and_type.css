@@ -1,0 +1,210 @@
+/* ==========================================================================
+   RestoMind AI — Design Tokens: Color + Typography
+   --------------------------------------------------------------------------
+   The single source of truth for foundations. Import this on every screen:
+     <link rel="stylesheet" href="colors_and_type.css">
+   Then add `data-theme="dark"` to <html> for dark mode, and `dir="rtl"`
+   for Arabic. Tokens below are referenced by every UI kit + slide.
+   ========================================================================== */
+
+/* ----------------------------- Fonts ------------------------------------- */
+/* English / numeric UI — Inter */
+@font-face { font-family:"Inter"; src:url("fonts/Inter-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:"Inter"; src:url("fonts/Inter-Medium.ttf") format("truetype"); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:"Inter"; src:url("fonts/Inter-SemiBold.ttf") format("truetype"); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:"Inter"; src:url("fonts/Inter-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:swap; }
+/* Display optical size — Inter 24pt, for large headings / hero numbers */
+@font-face { font-family:"Inter Display"; src:url("fonts/Inter-Display-SemiBold.ttf") format("truetype"); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:"Inter Display"; src:url("fonts/Inter-Display-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:swap; }
+/* Arabic UI — IBM Plex Sans Arabic */
+@font-face { font-family:"IBM Plex Sans Arabic"; src:url("fonts/IBMPlexSansArabic-Light.ttf") format("truetype"); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:"IBM Plex Sans Arabic"; src:url("fonts/IBMPlexSansArabic-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:"IBM Plex Sans Arabic"; src:url("fonts/IBMPlexSansArabic-Medium.ttf") format("truetype"); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:"IBM Plex Sans Arabic"; src:url("fonts/IBMPlexSansArabic-SemiBold.ttf") format("truetype"); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:"IBM Plex Sans Arabic"; src:url("fonts/IBMPlexSansArabic-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:swap; }
+/* Arabic alternative / display — Tajawal */
+@font-face { font-family:"Tajawal"; src:url("fonts/Tajawal-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:"Tajawal"; src:url("fonts/Tajawal-Medium.ttf") format("truetype"); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:"Tajawal"; src:url("fonts/Tajawal-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:"Tajawal"; src:url("fonts/Tajawal-ExtraBold.ttf") format("truetype"); font-weight:800; font-style:normal; font-display:swap; }
+/* Technical labels, codes, dense numerics — Geist Mono */
+@font-face { font-family:"Geist Mono"; src:url("fonts/GeistMono-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:"Geist Mono"; src:url("fonts/GeistMono-Medium.ttf") format("truetype"); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:"Geist Mono"; src:url("fonts/GeistMono-SemiBold.ttf") format("truetype"); font-weight:600; font-style:normal; font-display:swap; }
+
+/* ===========================================================================
+   COLOR TOKENS
+   =========================================================================== */
+:root {
+  /* ---- Brand identity scale (Deep Teal / Emerald) ---- */
+  --teal-50:  #F0FCFA;
+  --teal-100: #DFF7F3;
+  --teal-200: #B9EDE3;
+  --teal-300: #7FDccb;
+  --teal-400: #35B6A8;
+  --teal-500: #16A672;   /* emerald action */
+  --teal-600: #0F7A66;
+  --teal-700: #0F5B4C;   /* core brand primary */
+  --teal-800: #0B493E;
+  --teal-900: #063F3F;
+
+  /* ---- Context accent ramps ---- */
+  --order-50:#FFF3E8;  --order-300:#FDBA74; --order-500:#F97316; --order-600:#EA6A0C; /* ordering / POS / commerce */
+  --prep-50:#EAFBEF;   --prep-300:#86EFAC;  --prep-500:#22C55E;  --prep-600:#16A34A;  /* prep / inventory freshness */
+  --ai-50:#F0E9FF;     --ai-300:#C4B5FD;    --ai-500:#7C3AED;    --ai-600:#6D28D9;    /* AI / insights */
+  --finance-50:#E8EEFF;--finance-300:#93B4FF;--finance-500:#1E3A8A;--finance-600:#172E6E;/* finance / invoices */
+  --staff-50:#FFFAEB;  --staff-300:#FCD34D; --staff-500:#F59E0B;  --staff-600:#D97E06; /* staff / scheduling */
+
+  /* ---- Status ---- */
+  --success-50:#ECFDF3; --success-500:#12B76A; --success-600:#0E9F5B;
+  --warning-50:#FFFAEB; --warning-500:#F59E0B; --warning-600:#D97E06;
+  --danger-50:#FEF3F2;  --danger-500:#D92D20;  --danger-600:#B42318;
+  --info-50:#EFF6FF;    --info-500:#2563EB;    --info-600:#1D4ED8;
+
+  /* =====================  LIGHT MODE (default)  ===================== */
+  --bg-app:          #F6F7F4;
+  --bg-surface:      #FFFFFF;
+  --bg-surface-soft: #F9FAF7;
+  --bg-surface-muted:#EEF2ED;
+  --bg-inset:        #F3F5F2;
+
+  --text-primary:    #111827;
+  --text-secondary:  #4B5563;
+  --text-muted:      #8A9389;
+  --text-inverse:    #FFFFFF;
+
+  --border-subtle:   #E5E7DF;
+  --border-strong:   #D1D5C9;
+  --border-focus:    var(--teal-500);
+
+  --brand-primary:       #0F5B4C;
+  --brand-primary-hover: #0B493E;
+  --brand-primary-soft:  #E5F3EF;
+  --brand-emerald:       #16A672;
+  --brand-emerald-soft:  #E7F8F0;
+
+  /* role-bound semantic accents (resolve to context ramps) */
+  --accent-order:#F97316;   --accent-order-soft:#FFF3E8;
+  --accent-prep:#22C55E;    --accent-prep-soft:#EAFBEF;
+  --accent-ai:#7C3AED;      --accent-ai-soft:#F0E9FF;
+  --accent-finance:#1E3A8A; --accent-finance-soft:#E8EEFF;
+  --accent-staff:#F59E0B;   --accent-staff-soft:#FFFAEB;
+  --accent-warning:#F59E0B; --accent-warning-soft:#FFFAEB;
+  --accent-danger:#D92D20;  --accent-danger-soft:#FEF3F2;
+  --accent-success:#12B76A; --accent-success-soft:#ECFDF3;
+
+  /* chart palette (max 4-5 hues per chart) */
+  --chart-1:#0F5B4C; --chart-2:#35B6A8; --chart-3:#F97316; --chart-4:#7C3AED; --chart-5:#93B4FF;
+  --chart-grid:#E5E7DF; --chart-track:#EEF2ED;
+
+  /* ---- Radius ---- */
+  --radius-xs:6px; --radius-sm:10px; --radius-md:14px; --radius-lg:18px;
+  --radius-xl:24px; --radius-2xl:32px; --radius-pill:999px;
+
+  /* ---- Spacing scale ---- */
+  --space-2:2px;  --space-4:4px;  --space-6:6px;  --space-8:8px;  --space-12:12px;
+  --space-16:16px;--space-20:20px;--space-24:24px;--space-32:32px;--space-40:40px;
+  --space-48:48px;--space-64:64px;
+
+  /* ---- Elevation (border first, shadow second) ---- */
+  --shadow-soft:    0 8px 24px rgba(15,35,35,.06);
+  --shadow-card:    0 12px 32px rgba(15,35,35,.08);
+  --shadow-popover: 0 18px 48px rgba(15,23,42,.16);
+  --shadow-modal:   0 28px 80px rgba(15,23,42,.24);
+  --shadow-glow-ai: 0 0 32px rgba(124,58,237,.18);
+
+  /* ---- Motion ---- */
+  --motion-fast:120ms; --motion-base:180ms; --motion-popover:220ms;
+  --motion-drawer:280ms; --motion-page:420ms; --motion-reveal:600ms; --motion-ai:900ms;
+  --ease-out:cubic-bezier(.22,.61,.36,1);
+  --ease-in:cubic-bezier(.55,.06,.68,.19);
+  --ease-in-out:cubic-bezier(.65,.05,.36,1);
+  --ease-spring:cubic-bezier(.34,1.56,.64,1);
+
+  /* ---- Type families ---- */
+  --font-sans:"Inter","IBM Plex Sans Arabic",system-ui,-apple-system,sans-serif;
+  --font-display:"Inter Display","Inter","IBM Plex Sans Arabic",sans-serif;
+  --font-arabic:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif;
+  --font-arabic-display:"Tajawal","IBM Plex Sans Arabic",sans-serif; /* alt Arabic display */
+  --font-mono:"Geist Mono",ui-monospace,"SFMono-Regular",monospace;
+}
+
+/* ==========================  DARK MODE  ============================== */
+:root[data-theme="dark"],
+[data-theme="dark"] {
+  --bg-app:          #070B0A;
+  --bg-surface:      #111716;
+  --bg-surface-soft: #18211F;
+  --bg-surface-muted:#1D2825;
+  --bg-inset:        #0C1211;
+
+  --text-primary:    #F7FAF8;
+  --text-secondary:  #B7C3BD;
+  --text-muted:      #77857F;
+  --text-inverse:    #07110E;
+
+  --border-subtle:   #26332F;
+  --border-strong:   #35443F;
+  --border-focus:    #33D3A0;
+
+  --brand-primary:       #33D3A0;
+  --brand-primary-hover: #5BE0B5;
+  --brand-primary-soft:  rgba(51,211,160,.12);
+  --brand-emerald:       #33D3A0;
+  --brand-emerald-soft:  rgba(51,211,160,.14);
+
+  --accent-order:#FB923C;   --accent-order-soft:rgba(251,146,60,.14);
+  --accent-prep:#4ADE80;    --accent-prep-soft:rgba(74,222,128,.14);
+  --accent-ai:#A78BFA;      --accent-ai-soft:rgba(167,139,250,.16);
+  --accent-finance:#8EA7FF; --accent-finance-soft:rgba(142,167,255,.14);
+  --accent-staff:#FBBF24;   --accent-staff-soft:rgba(251,191,36,.14);
+  --accent-warning:#FBBF24; --accent-warning-soft:rgba(251,191,36,.14);
+  --accent-danger:#F87171;  --accent-danger-soft:rgba(248,113,113,.14);
+  --accent-success:#4ADE80; --accent-success-soft:rgba(74,222,128,.14);
+
+  --chart-1:#33D3A0; --chart-2:#5BE0B5; --chart-3:#FB923C; --chart-4:#A78BFA; --chart-5:#8EA7FF;
+  --chart-grid:#26332F; --chart-track:#1D2825;
+
+  --shadow-soft:    0 8px 24px rgba(0,0,0,.40);
+  --shadow-card:    0 12px 32px rgba(0,0,0,.48);
+  --shadow-popover: 0 18px 48px rgba(0,0,0,.60);
+  --shadow-modal:   0 28px 80px rgba(0,0,0,.70);
+  --shadow-glow-ai: 0 0 36px rgba(167,139,250,.26);
+}
+
+/* ===========================================================================
+   TYPOGRAPHY — semantic helpers
+   Scale: display 48/56 · h1 36/44 · h2 28/36 · h3 22/30 · title 18/26
+          body 15/24 · body-sm 13/20 · caption 12/16 · micro 11/14
+   =========================================================================== */
+:root {
+  --fs-display:48px; --lh-display:56px;
+  --fs-h1:36px;      --lh-h1:44px;
+  --fs-h2:28px;      --lh-h2:36px;
+  --fs-h3:22px;      --lh-h3:30px;
+  --fs-title:18px;   --lh-title:26px;
+  --fs-body:15px;    --lh-body:24px;
+  --fs-body-sm:13px; --lh-body-sm:20px;
+  --fs-caption:12px; --lh-caption:16px;
+  --fs-micro:11px;   --lh-micro:14px;
+}
+
+.rm-display{ font-family:var(--font-display); font-size:var(--fs-display); line-height:var(--lh-display); font-weight:700; letter-spacing:-.02em; color:var(--text-primary); }
+.rm-h1{ font-family:var(--font-display); font-size:var(--fs-h1); line-height:var(--lh-h1); font-weight:700; letter-spacing:-.02em; color:var(--text-primary); }
+.rm-h2{ font-family:var(--font-display); font-size:var(--fs-h2); line-height:var(--lh-h2); font-weight:600; letter-spacing:-.015em; color:var(--text-primary); }
+.rm-h3{ font-family:var(--font-sans); font-size:var(--fs-h3); line-height:var(--lh-h3); font-weight:600; letter-spacing:-.01em; color:var(--text-primary); }
+.rm-title{ font-family:var(--font-sans); font-size:var(--fs-title); line-height:var(--lh-title); font-weight:600; color:var(--text-primary); }
+.rm-body{ font-family:var(--font-sans); font-size:var(--fs-body); line-height:var(--lh-body); font-weight:400; color:var(--text-secondary); }
+.rm-body-strong{ font-family:var(--font-sans); font-size:var(--fs-body); line-height:var(--lh-body); font-weight:500; color:var(--text-primary); }
+.rm-body-sm{ font-family:var(--font-sans); font-size:var(--fs-body-sm); line-height:var(--lh-body-sm); font-weight:400; color:var(--text-secondary); }
+.rm-label{ font-family:var(--font-sans); font-size:var(--fs-body-sm); line-height:var(--lh-body-sm); font-weight:500; color:var(--text-secondary); }
+.rm-caption{ font-family:var(--font-sans); font-size:var(--fs-caption); line-height:var(--lh-caption); font-weight:500; color:var(--text-muted); }
+.rm-micro{ font-family:var(--font-sans); font-size:var(--fs-micro); line-height:var(--lh-micro); font-weight:500; letter-spacing:.04em; text-transform:uppercase; color:var(--text-muted); }
+/* Numeric: tabular figures for KPIs, finance, tables */
+.rm-num{ font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1,"cv01" 1; letter-spacing:-.01em; }
+.rm-kpi{ font-family:var(--font-display); font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:-.02em; color:var(--text-primary); }
+.rm-mono{ font-family:var(--font-mono); font-variant-numeric:tabular-nums; }
+
+/* RTL: switch family + direction. Apply dir="rtl" on <html> or a container. */
+[dir="rtl"]{ --font-sans:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif; --font-display:"IBM Plex Sans Arabic","Inter Display",sans-serif; }
+[dir="rtl"] .rm-display,[dir="rtl"] .rm-h1,[dir="rtl"] .rm-h2{ letter-spacing:0; }

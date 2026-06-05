@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:#070B0A;padding:26px;box-sizing:border-box}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .sw{border-radius:12px;height:78px;border:1px solid #26332F;display:flex;flex-direction:column;justify-content:flex-end;padding:10px}
+  .sw b{font-size:12px;font-weight:600;color:#F7FAF8}
+  .sw span{font-family:var(--font-mono);font-size:10px;color:#77857F}
+  .txtrow{display:flex;gap:22px;margin-top:18px;align-items:baseline}
+  .t{font-weight:600}
+</style></head>
+<body>
+  <div class="grid">
+    <div class="sw" style="background:#070B0A"><b>App</b><span>#070B0A</span></div>
+    <div class="sw" style="background:#111716"><b>Surface</b><span>#111716</span></div>
+    <div class="sw" style="background:#18211F"><b>Surface soft</b><span>#18211F</span></div>
+    <div class="sw" style="background:#1D2825"><b>Elevated</b><span>#1D2825</span></div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+    <div class="sw" style="background:#111716;border-color:#26332F"><b>Border subtle</b><span>#26332F</span></div>
+    <div class="sw" style="background:#111716;border:1px solid #35443F"><b>Border strong</b><span>#35443F</span></div>
+    <div class="sw" style="background:#111716;border:2px solid #33D3A0"><b style="color:#33D3A0">Brand accent</b><span>#33D3A0</span></div>
+    <div class="sw" style="background:#111716;border:2px solid #A78BFA"><b style="color:#A78BFA">AI glow</b><span>#A78BFA</span></div>
+  </div>
+  <div class="txtrow">
+    <span class="t" style="color:#F7FAF8;font-size:18px">Primary text</span>
+    <span class="t" style="color:#B7C3BD;font-size:15px">Secondary</span>
+    <span class="t" style="color:#77857F;font-size:13px">Muted</span>
+  </div>
+</body></html>

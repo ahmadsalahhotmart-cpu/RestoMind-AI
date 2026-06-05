@@ -1,0 +1,130 @@
+/* Light Mode Variables (Default) */
+:root {
+  /* Backgrounds */
+  --rm-bg-app: #F6F7F4;
+  --rm-bg-surface: #FFFFFF;
+  --rm-bg-surface-soft: #F9FAF7;
+  --rm-bg-surface-muted: #EEF2ED;
+  --rm-bg-elevated: #FFFFFF; /* Default to surface for light mode */
+
+  /* Text Colors */
+  --rm-text-primary: #111827;
+  --rm-text-secondary: #4B5563;
+  --rm-text-muted: #8A9389;
+  --rm-text-inverse: #FFFFFF;
+
+  /* Borders */
+  --rm-border-subtle: #E5E7DF;
+  --rm-border-strong: #D1D5C9;
+
+  /* Brand Colors */
+  --rm-brand-primary: #0F5B4C;
+  --rm-brand-primary-hover: #0B493E;
+  --rm-brand-primary-soft: #E5F3EF;
+  --rm-brand-emerald: #16A672;
+  --rm-brand-emerald-soft: #E7F8F0;
+
+  /* Accent Colors */
+  --rm-accent-order: #F97316;
+  --rm-accent-order-soft: #FFF3E8;
+  --rm-accent-prep: #22C55E;
+  --rm-accent-prep-soft: #EAFBEF;
+  --rm-accent-ai: #7C3AED;
+  --rm-accent-ai-soft: #F0E9FF;
+  --rm-accent-finance: #1E3A8A;
+  --rm-accent-finance-soft: #E8EEFF;
+  --rm-accent-warning: #F59E0B;
+  --rm-accent-warning-soft: #FFFAEB;
+  --rm-accent-danger: #D92D20;
+  --rm-accent-danger-soft: #FEF3F2;
+  --rm-accent-success: #12B76A;
+  --rm-accent-success-soft: #ECFDF3;
+
+  /* Radius Tokens */
+  --rm-radius-xs: 6px;
+  --rm-radius-sm: 10px;
+  --rm-radius-md: 14px;
+  --rm-radius-lg: 18px;
+  --rm-radius-xl: 24px;
+  --rm-radius-2xl: 32px;
+  --rm-radius-pill: 999px;
+
+  /* Shadow Tokens */
+  --rm-shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
+  --rm-shadow-card: 0 12px 32px rgba(15, 23, 42, 0.08);
+  --rm-shadow-popover: 0 18px 48px rgba(15, 23, 42, 0.16);
+  --rm-shadow-modal: 0 28px 80px rgba(15, 23, 42, 0.24);
+  --rm-shadow-glow-ai: 0 0 32px rgba(124, 58, 237, 0.18);
+
+  /* Motion Durations */
+  --rm-motion-fast: 120ms;
+  --rm-motion-base: 180ms;
+  --rm-motion-popover: 220ms;
+  --rm-motion-drawer: 280ms;
+  --rm-motion-page: 420ms;
+  --rm-motion-dashboard-reveal: 600ms;
+  --rm-motion-ai-generation: 900ms;
+
+  /* Typography Fonts */
+  --rm-font-arabic: var(--font-ibm-plex-sans-arabic, "IBM Plex Sans Arabic"), var(--font-inter, "Inter"), ui-sans-serif, system-ui, sans-serif;
+  --rm-font-english: var(--font-inter, "Inter"), ui-sans-serif, system-ui, sans-serif;
+
+  /* Typography Scale (size / line-height) */
+  --rm-font-display-size: 48px; --rm-font-display-lh: 56px;
+  --rm-font-h1-size: 36px; --rm-font-h1-lh: 44px;
+  --rm-font-h2-size: 28px; --rm-font-h2-lh: 36px;
+  --rm-font-h3-size: 22px; --rm-font-h3-lh: 30px;
+  --rm-font-title-size: 18px; --rm-font-title-lh: 26px;
+  --rm-font-body-size: 15px; --rm-font-body-lh: 24px;
+  --rm-font-body-small-size: 13px; --rm-font-body-small-lh: 20px;
+  --rm-font-caption-size: 12px; --rm-font-caption-lh: 16px;
+  --rm-font-micro-size: 11px; --rm-font-micro-lh: 14px;
+}
+
+/* Dark Mode Overrides */
+.dark {
+  /* Backgrounds */
+  --rm-bg-app: #070B0A;
+  --rm-bg-surface: #111716;
+  --rm-bg-surface-soft: #18211F;
+  --rm-bg-surface-muted: #23302C;
+  --rm-bg-elevated: #1D2825; /* Specific to dark mode */
+
+  /* Text Colors */
+  --rm-text-primary: #F7FAF8;
+  --rm-text-secondary: #B7C3BD;
+  --rm-text-muted: #77857F;
+  --rm-text-inverse: #07110F;
+
+  /* Borders */
+  --rm-border-subtle: #26332F;
+  --rm-border-strong: #35443F;
+
+  /* Brand Colors */
+  --rm-brand-primary: #33D3A0;
+  --rm-brand-primary-hover: #5BE0B2;
+  --rm-brand-primary-soft: rgba(51, 211, 160, 0.12); /* Adjusted for dark mode */
+  --rm-brand-emerald: #4ADE80; /* Adjusted for dark mode */
+  --rm-brand-emerald-soft: rgba(74, 222, 128, 0.14);
+
+  /* Accent Colors (Dark mode adjusted) */
+  --rm-accent-order: #FB923C;
+  --rm-accent-order-soft: rgba(251, 146, 60, 0.14);
+  --rm-accent-prep: #4ADE80;
+  --rm-accent-prep-soft: rgba(74, 222, 128, 0.14);
+  --rm-accent-ai: #A78BFA;
+  --rm-accent-ai-soft: rgba(167, 139, 250, 0.16);
+  --rm-accent-finance: #8EA7FF;
+  --rm-accent-finance-soft: rgba(142, 167, 255, 0.16);
+  --rm-accent-danger: #F87171;
+  --rm-accent-danger-soft: rgba(248, 113, 113, 0.14);
+  --rm-accent-warning: #FBBF24;
+  --rm-accent-warning-soft: rgba(251, 191, 36, 0.14);
+  --rm-accent-success: #4ADE80; /* Often same as prep green or adjusted */
+  --rm-accent-success-soft: rgba(74, 222, 128, 0.14);
+
+  /* Shadow adjustments for dark mode if needed, e.g. lighter shadows */
+  --rm-shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --rm-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --rm-shadow-popover: 0 12px 32px rgba(0, 0, 0, 0.4);
+}

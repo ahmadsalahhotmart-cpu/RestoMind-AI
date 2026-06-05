@@ -1,0 +1,15 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Drinks product artwork</title>
+  <desc id="desc">Neutral beverage product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F2F7F9"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <circle cx="320" cy="202" r="112" fill="#E8F3FF"/>
+  <path d="M282 118H370L354 286H298L282 118Z" fill="#0F5B4C"/>
+  <path d="M294 158H358L350 252H302L294 158Z" fill="#33D3A0"/>
+  <path d="M286 118H376" stroke="#0B493E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M352 114L390 78" stroke="#7C3AED" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="394" cy="75" r="10" fill="#F97316"/>
+  <circle cx="254" cy="190" r="8" fill="#16A672"/>
+  <circle cx="410" cy="220" r="7" fill="#F59E0B"/>
+  <path d="M270 326H370" stroke="#D2E1EA" stroke-width="10" stroke-linecap="round"/>
+</svg>

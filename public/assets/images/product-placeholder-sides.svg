@@ -1,0 +1,15 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Sides product artwork</title>
+  <desc id="desc">Neutral side dish product artwork.</desc>
+  <rect width="640" height="420" rx="32" fill="#F7F4EF"/>
+  <rect x="24" y="24" width="592" height="372" rx="28" fill="#FFFFFF"/>
+  <circle cx="320" cy="200" r="112" fill="#FFF4D6"/>
+  <path d="M248 260H392L374 142H266L248 260Z" fill="#0F5B4C"/>
+  <path d="M277 132L292 238" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M318 126L320 238" stroke="#F97316" stroke-width="18" stroke-linecap="round"/>
+  <path d="M360 132L344 238" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M260 270H380" stroke="#0B493E" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="420" cy="170" r="8" fill="#16A672"/>
+  <circle cx="222" cy="210" r="7" fill="#7C3AED"/>
+  <path d="M264 326H376" stroke="#DED8CE" stroke-width="10" stroke-linecap="round"/>
+</svg>

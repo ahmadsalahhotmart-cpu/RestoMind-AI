@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:28px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px}
+  .lbl{font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:-8px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:8px;font-size:12px;font-weight:600}
+  .badge i{width:13px;height:13px}
+  .dot::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;display:inline-block}
+  .tab{display:flex;gap:4px;background:var(--bg-inset);padding:4px;border-radius:12px;width:max-content}
+  .tab button{border:none;background:transparent;font:inherit;font-size:13px;font-weight:600;color:var(--text-muted);padding:7px 16px;border-radius:9px;cursor:pointer}
+  .tab button.on{background:var(--bg-surface);color:var(--brand-primary);box-shadow:var(--shadow-soft)}
+  .chip{display:inline-flex;align-items:center;padding:7px 15px;border-radius:999px;font-size:13px;font-weight:500;border:1px solid var(--border-strong);color:var(--text-secondary)}
+  .chip.on{background:var(--brand-primary);border-color:var(--brand-primary);color:#fff}
+</style>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script></head>
+<body>
+  <div><div class="lbl">STATUS BADGES</div><div class="row" style="margin-top:12px">
+    <span class="badge dot" style="color:#0E9F5B;background:#ECFDF3">Ready</span>
+    <span class="badge dot" style="color:#EA6A0C;background:#FFF3E8">Cooking</span>
+    <span class="badge dot" style="color:#B42318;background:#FEF3F2">Delayed</span>
+    <span class="badge" style="color:#6D28D9;background:#F0E9FF"><i data-lucide="sparkles"></i>AI</span>
+    <span class="badge" style="color:#0E9F5B;background:#ECFDF3"><i data-lucide="check"></i>Connected</span>
+    <span class="badge" style="color:#1D4ED8;background:#EFF6FF">Processing</span>
+  </div></div>
+  <div><div class="lbl">SEGMENTED TABS</div><div class="tab" style="margin-top:12px">
+    <button class="on">All orders</button><button>Dine-in</button><button>Takeaway</button><button>Delivery</button>
+  </div></div>
+  <div><div class="lbl">FILTER CHIPS</div><div class="row" style="margin-top:12px">
+    <span class="chip on">All menu</span><span class="chip">Main courses</span><span class="chip">Beverages</span><span class="chip">Desserts</span><span class="chip">Promotions</span>
+  </div></div>
+  <script>lucide.createIcons();</script>
+</body></html>

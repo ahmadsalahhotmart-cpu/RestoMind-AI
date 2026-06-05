@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0}
+  body{width:700px;font-family:var(--font-sans);background:var(--bg-surface);padding:28px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px}
+  .fam{display:flex;flex-direction:column;gap:6px}
+  .lbl{font-family:var(--font-mono);font-size:11px;color:var(--text-muted)}
+  .big{font-size:30px;font-weight:600;color:var(--text-primary)}
+  .wts{font-size:15px;color:var(--text-secondary);display:flex;gap:16px;flex-wrap:wrap}
+  .wts b{color:var(--text-primary)}
+</style></head>
+<body>
+  <div class="fam">
+    <div class="lbl">--font-sans · Inter · English &amp; numerics</div>
+    <div class="big" style="font-family:'Inter'">Order desk &amp; dashboards 1234567890</div>
+    <div class="wts" style="font-family:'Inter'"><span style="font-weight:400">Regular</span><span style="font-weight:500">Medium</span><b style="font-weight:600">SemiBold</b><b style="font-weight:700">Bold</b></div>
+  </div>
+  <div class="fam">
+    <div class="lbl">--font-arabic · IBM Plex Sans Arabic · RTL</div>
+    <div class="big" style="font-family:'IBM Plex Sans Arabic';direction:rtl">ملخص اليوم والطلبات ١٢٣٤٥</div>
+    <div class="wts" style="font-family:'IBM Plex Sans Arabic';direction:rtl"><span style="font-weight:400">عادي</span><span style="font-weight:500">متوسط</span><b style="font-weight:600">نصف عريض</b><b style="font-weight:700">عريض</b></div>
+  </div>
+  <div class="fam">
+    <div class="lbl">--font-arabic-display · Tajawal · alt Arabic display</div>
+    <div class="big" style="font-family:'Tajawal';direction:rtl;font-weight:700">عناوين عريضة وأرقام ١٢٣٤٥</div>
+  </div>
+  <div class="fam">
+    <div class="lbl">--font-mono · Geist Mono · codes &amp; technical labels</div>
+    <div class="big" style="font-family:'Geist Mono';font-size:24px">SKU-08842 · 19:42 · +12.5%</div>
+  </div>
+</body></html>
