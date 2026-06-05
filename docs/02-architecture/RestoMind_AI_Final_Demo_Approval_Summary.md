@@ -1,13 +1,13 @@
 # RestoMind AI — Final Demo Approval Summary
 
 > **Classification:** Internal — Demo Ready
-> **Status as of:** June 2026 (Post Pack 043)
+> **Status as of:** June 2026 (Post Pack 055A.1)
 
 ---
 
 ## 1. Executive Summary
 
-RestoMind AI has completed the final polish phase (Packs 038–043) and is now **ready for internal stakeholder demo** and **conditionally ready for controlled investor walkthrough**. The application demonstrates a complete restaurant operations dashboard with AI-powered insights, kitchen display, smart ordering, and finance tracking.
+RestoMind AI has completed final polish, Auth/session protection, RLS Phase 1, and local Git preflight. It is now **ready for internal stakeholder demo** and **ready for controlled investor walkthrough** with protected preview access and demo framing. The application demonstrates a complete restaurant operations dashboard with AI-powered insights, kitchen display, smart ordering, and finance tracking.
 
 | Readiness Level | Status |
 |---|---|
@@ -15,7 +15,7 @@ RestoMind AI has completed the final polish phase (Packs 038–043) and is now *
 | Controlled investor walkthrough | **READY** (with demo framing) |
 | Public launch | **NOT READY** |
 
-**Overall Demo Readiness Score:** ~9.2/10
+**Overall Demo Readiness Score:** ~9.4/10
 
 ---
 
@@ -55,21 +55,38 @@ RestoMind AI has completed the final polish phase (Packs 038–043) and is now *
 
 ---
 
-## 4. What Remains NOT Production-Ready
+## 4. What Was Added for Staging Readiness (Packs 047–055A.1)
+
+| Area | Status | Notes |
+|---|---|---|
+| Auth route protection | Implemented | `/app/:path*` protected through Next 16 `proxy.ts` |
+| Login/logout flow | Implemented | Supabase email/password demo login and topbar logout |
+| Session UI | Implemented | Auth provider exposes current session and loading state |
+| RLS Phase 1 | Implemented locally | SELECT-only policies on 7 core SaaS tables |
+| Demo Auth user | Verified locally | `demo@restomind.sa` linked to `public.app_users.user_owner` |
+| Build verification | Passed | `npm run build` passes |
+| Git preflight | Completed | Initial local commit created for staging preview prep |
+
+---
+
+## 5. What Remains NOT Production-Ready
 
 | Gap | Status |
 |---|---|
-| Authentication | Not implemented — no login flow |
-| Row-Level Security (RLS) | Not configured |
+| Hosted staging Supabase | Not created yet |
+| Hosted staging migrations/seed | Not applied yet |
+| Vercel preview deployment | Not configured yet |
+| Preview access protection | Not configured yet |
 | Real write-back workflows | Demo only — no Supabase writes |
 | Realtime/polling | Not added |
-| Staging/preview deployment | Not configured |
 | Production env vars | Not set |
 | External AI provider | Not connected |
 
 ---
 
-## 5. Demo Script Outline
+## 6. Demo Script Outline
+
+Start at `/login`, sign in with the protected demo account, then continue to the app demo routes.
 
 ### 1. Dashboard (`/app/dashboard`)
 - Show KPI grid: gross revenue, net revenue, profit, orders today
@@ -114,44 +131,47 @@ RestoMind AI has completed the final polish phase (Packs 038–043) and is now *
 
 ---
 
-## 6. Remaining Risks
+## 7. Remaining Risks
 
 | Risk | Severity | Mitigation |
 |---|---|---|
 | Inert buttons (Mark ready, Contact customer) | Low | Expected in demo mode — no Supabase writes |
 | Mobile nav lacks aria-label | Low | Minor WCAG gap — functional |
-| No Auth flow | Medium | Demo framing required for investors |
+| Hosted staging not deployed yet | Medium | Complete Supabase/Vercel staging setup before external walkthrough |
+| App pages still use server-side service-role reads | Medium | Accept only for controlled staging; convert data loaders in a later RLS phase |
 | No real write-back | Medium | Demo mode only — no production data |
 
 ---
 
-## 7. Clear Recommendation
+## 8. Clear Recommendation
 
 | Demo Type | Recommendation |
 |---|---|
 | **Internal stakeholder demo** | **YES** — Ready to run now |
-| **Investor/public walkthrough** | **YES, with framing** — Frame as "demo mode" and "internal prototype" |
-| **Public launch** | **NO** — Auth, RLS, write-back, realtime required first |
+| **Investor walkthrough** | **YES, with protected preview access and demo framing** |
+| **Public launch** | **NO** — hosted staging QA, write-back, realtime, and production hardening required first |
 
 ---
 
-## 8. Recommended Next Packs
+## 9. Recommended Next Packs
 
 | Pack | Focus | Priority |
 |---|---|---|
-| Pack 045 | Staging / Preview Deployment Planning | High |
-| Pack 046 | Auth/RLS Planning | High |
-| Pack 047 | Write-back Workflow Planning | Medium |
-| Pack 048 | Realtime/Polling Planning | Medium |
+| Pack 055B | Hosted Supabase Staging Setup | High |
+| Pack 055C | Vercel Preview Deployment | High |
+| Pack 055D | Full Staging Smoke QA | High |
+| Future Pack | Write-back Workflow Planning | Medium |
+| Future Pack | Realtime/Polling Planning | Medium |
 
 ---
 
-## 9. Build Verification
+## 10. Build Verification
 
 ```
 ✓ npm run build — PASS
-✓ All 8 routes — HTTP 200
-✓ No critical console errors
+✓ Auth login/logout QA — PASS locally
+✓ RLS Phase 1 QA — PASS locally
+✓ Initial Git preflight — PASS locally
 ```
 
 ---
